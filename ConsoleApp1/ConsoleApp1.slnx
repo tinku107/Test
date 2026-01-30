@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../DPT.Tests/DPT.Tests.csproj" />
+  <Project Path="ConsoleApp1.csproj" />
+</Solution>
